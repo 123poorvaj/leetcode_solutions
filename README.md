@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0125-valid-palindrome) |
 | [0202-happy-number](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/123poorvaj/leetcode_solutions/tree/master/0344-reverse-string) |
 ## Array
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/123poorvaj/https-github.com-123poorvaj-DSA-problem-solutions/tree/master/0628-maximum-product-of-three-numbers) |
